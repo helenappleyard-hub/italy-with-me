@@ -58,6 +58,7 @@ a:hover { color: var(--text-link-hover); }
 /* Walks */
 .walks { background: var(--surface-band); padding: var(--section-y) var(--gutter); display: flex; flex-direction: column; align-items: center; gap: var(--space-7); }
 .walks__head { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); text-align: center; }
+.walks__intro { margin: 0; max-width: 62ch; font-size: clamp(17px, 2.2vw, 19px); line-height: 1.6; color: var(--text-body); text-wrap: pretty; }
 .walks__grid { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: var(--space-6); }
 .walk-body { margin: 0; line-height: 1.6; text-wrap: pretty; }
 .walk-detail { margin: 0; font-size: var(--fs-small); line-height: 1.5; color: var(--text-secondary); }

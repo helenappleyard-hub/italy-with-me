@@ -116,17 +116,11 @@
       id: signupId,
       email: email,
       when: document.getElementById('when').value,
-      who: document.getElementById('who').value,
-      walk: document.getElementById('walk').value
+      who: document.getElementById('who').value
     };
     // The sign-up itself is already saved; don't hold the guest up on the extras.
-    if (SIGNUP_ENDPOINT && (answers.when || answers.who || answers.walk)) post(answers).catch(function () {});
+    if (SIGNUP_ENDPOINT && (answers.when || answers.who)) post(answers).catch(function () {});
     show('done');
-  });
-
-  // "Contact me" on a tour card pre-selects that tour in the details step.
-  document.querySelectorAll('[data-walk]').forEach(function (btn) {
-    btn.addEventListener('click', function () { document.getElementById('walk').value = btn.dataset.walk; });
   });
 
   document.querySelector('[data-skip]').addEventListener('click', function () { show('done'); });
@@ -134,7 +128,7 @@
   var shareBtn = document.querySelector('[data-share]');
   shareBtn.addEventListener('click', function () {
     var url = location.href.split('#')[0];
-    var data = { title: 'Italy With Me', text: 'Private walks in Florence with Helen Appleyard', url: url };
+    var data = { title: 'Italy With Me', text: 'Small group tours of Florence in 2027 with Helen Appleyard', url: url };
     if (navigator.share) {
       navigator.share(data).catch(function () {});
       return;
