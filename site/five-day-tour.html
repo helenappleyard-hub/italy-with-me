@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="ds/components/components.css">
   <link rel="stylesheet" href="css/page.css">
   <link rel="stylesheet" href="css/itinerary.css">
+  <script src="js/slides.js" defer></script>
 </head>
 <body>
 <!-- Fleur-de-lys ornament by Lorc (game-icons.net), CC BY 3.0. Icons: Lucide (ISC). -->
@@ -34,7 +35,7 @@
     <h1 id="it-title" class="it-hero__title">An Intimate Five Days in Florence</h1>
     <p class="it-hero__sub">Small-group journeys for six guests, shared like a local</p>
     <div class="iwm-divider iwm-divider--short" role="presentation" aria-hidden="true"><svg class="iwm-fleur" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true"><path d="M256 24c-31.466 48-62.932 96-62.932 160c0 56.794 37.144 113.568 45.514 148h34.836c8.37-34.432 45.514-91.206 45.514-148c0-64-31.466-112-62.932-160M98.637 206c-47.2 0-78.664 32-78.664 80c0 32 22.115 63.526 62.93 64c-15.732-16 .002-64 31.468-64c31.890 0 56.58 21.916 69.253 46h33.828c-13.744-47.520-49.108-126-118.813-126zm314.726 0c-69.705 0-105.070 78.480-118.814 126h33.827c12.673-24.084 37.362-46 69.252-46c31.465 0 47.2 48 31.466 64c40.816-.474 62.930-32 62.930-64c0-48-31.464-80-78.663-80zM153.076 350c-38.705 0-54.440 16-54.440 48c0 16 15.734 48 47.2 48c35.4 0 61.948-27 73.010-54h-35.682c-4.657 3.570-11.5 6-21.596 6c-15.733 0-31.464-32-8.492-48m37.694 0c.017.064.03.127.048.19c-13.29 2.16-12.694 23.343 1.793 23.79v.02H319.390l-.003-.02c14.486-.447 15.083-21.630 1.792-23.790c.017-.063.03-.126.048-.19zm168.154 0c22.972 16 7.24 48-8.492 48c-10.096 0-16.940-2.430-21.596-6h-35.682c11.062 27 37.610 54 73.010 54c31.466 0 47.2-32 47.2-48c0-32-15.735-48-54.440-48m-118.656 42c-15.733 16-15.734 48-31.467 64l31.468-16c0 16 0 32 15.732 48c15.733-16 15.732-32 15.732-48l31.467 16c-15.734-16-15.735-48-31.468-64z"/></svg></div>
-    <p class="it-hero__lead">This is Florence as I know and love it. Over five days and just six guests, we’ll wander, taste, create and discover the city the way Florentines live it. We’ll go behind the workshop doors, sit at the tables of my favourite trattorias, and spend time with the artisans, families and friends who make this city home.</p>
+    <p class="it-hero__lead">Over five days, with just six guests, we’ll wander, taste, create and discover the city the way Florentines live it. We’ll go behind the workshop doors, sit at the tables of my favourite trattorias, and spend time with the artisans, families and friends who make this city home.</p>
     <p class="it-hero__lead">Each morning there’s an optional walk up to Piazzale Michelangelo to watch the city wake up. Along the way, expect street musicians on every corner, leather markets, hidden workshops and a few surprises I like to keep up my sleeve.</p>
 
     <ul class="iwm-facts it-facts">
@@ -61,10 +62,22 @@
   <section class="it-days" aria-label="Day by day itinerary">
 
     <article class="it-day" aria-labelledby="day1">
-      <figure class="it-day__print"><img class="iwm-img-warm" src="images/experience-view-9767.webp" alt="The Duomo and terracotta rooftops of Florence seen from the green hills above the city" width="720" height="960" loading="lazy" style="object-position: center 20%;"></figure>
+      <figure class="it-day__print">
+        <div class="slides" data-slides role="region" aria-roledescription="carousel" aria-label="Photos from Day 1">
+          <div class="slides__track" tabindex="0">
+          <img class="iwm-img-warm" src="images/day1-bronze-david.webp" alt="The bronze David standing over Piazzale Michelangelo beneath umbrella pines and a big Tuscan sky" width="720" height="960" loading="lazy">
+          <img class="iwm-img-warm" src="images/day1-helen-wine-window.webp" alt="Helen raising a glass of white wine beside one of Florence’s little arched wine windows" width="720" height="960" loading="lazy">
+          <img class="iwm-img-warm" src="images/experience-view-9767.webp" alt="The Duomo and terracotta rooftops of Florence seen from the green hills above the city" width="720" height="960" loading="lazy" style="object-position: center 20%;">
+          </div>
+          <button type="button" class="slides__btn slides__btn--prev" aria-label="Previous photo"><svg class="iwm-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></button>
+          <button type="button" class="slides__btn slides__btn--next" aria-label="Next photo"><svg class="iwm-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></button>
+          <div class="slides__dots"></div>
+        </div>
+      </figure>
       <div class="it-day__body">
         <p class="eyebrow">Day 1</p>
         <h2 id="day1" class="it-day__title">Getting Acquainted</h2>
+        <p class="it-welcome"><em lang="it">Benvenuti a Firenze!</em> This is the Florence I know and love, and I can’t wait to share it with you. Today is all about settling in, finding our feet and falling for the city together, one coffee, one view and one glass of wine at a time.</p>
         <p>Our first morning begins with a gentle walk along the River Arno and across the Ponte Vecchio into the <em lang="it">Oltrarno</em>, Florence’s artisan heart on the “other side” of the river. Along the way we stop for a proper Italian coffee and a pastry still warm from the oven, because that’s the only way to start a day in Florence.</p>
         <p>From the medieval Torre San Niccolò we climb the Rampe del Poggi, terraced steps lined with fountains and grottoes, up to Piazzale Michelangelo. From here the whole city spreads out beneath you: terracotta rooftops, Brunelleschi’s dome, and the bell towers and bridges of the Arno, all watched over by the great bronze David.</p>
         <p>A little higher, we step into the peace of San Salvatore al Monte and then the beautiful Romanesque basilica of San Miniato al Monte. If the timing is right, you’ll hear the monks’ Gregorian chant echoing through the old stone.</p>
@@ -76,7 +89,18 @@
     </article>
 
     <article class="it-day" aria-labelledby="day2">
-      <figure class="it-day__print"><img class="iwm-img-warm" src="images/experience-musicians-2059.webp" alt="Two musicians playing guitar and violin on a bridge over the Arno, with a bottle of red wine between them" width="720" height="960" loading="lazy" style="object-position: center 35%;"></figure>
+      <figure class="it-day__print">
+        <div class="slides" data-slides role="region" aria-roledescription="carousel" aria-label="Photos from Day 2">
+          <div class="slides__track" tabindex="0">
+          <img class="iwm-img-warm" src="images/day2-sunset-terrace.webp" alt="A guest leaning on a stone balustrade, watching a golden sunset over the Arno, olive groves and cypress trees" width="720" height="960" loading="lazy">
+          <img class="iwm-img-warm" src="images/day2-velvet-slippers.webp" alt="A boutique window of velvet slippers and striped socks in burgundy, olive and mustard" width="720" height="960" loading="lazy">
+          <img class="iwm-img-warm" src="images/experience-musicians-2059.webp" alt="Two musicians playing guitar and violin on a bridge over the Arno, with a bottle of red wine between them" width="720" height="960" loading="lazy" style="object-position: center 35%;">
+          </div>
+          <button type="button" class="slides__btn slides__btn--prev" aria-label="Previous photo"><svg class="iwm-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></button>
+          <button type="button" class="slides__btn slides__btn--next" aria-label="Next photo"><svg class="iwm-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></button>
+          <div class="slides__dots"></div>
+        </div>
+      </figure>
       <div class="it-day__body">
         <p class="eyebrow">Day 2</p>
         <h2 id="day2" class="it-day__title">The Delights of the Oltrarno</h2>
@@ -106,7 +130,17 @@
     </article>
 
     <article class="it-day" aria-labelledby="day4">
-      <figure class="it-day__print"><img class="iwm-img-warm" src="images/experience-ebike-9711.webp" alt="A smiling rider on an e-bike in a cobbled Florentine street" width="720" height="960" loading="lazy"></figure>
+      <figure class="it-day__print">
+        <div class="slides" data-slides role="region" aria-roledescription="carousel" aria-label="Photos from Day 4">
+          <div class="slides__track" tabindex="0">
+          <img class="iwm-img-warm" src="images/experience-ebike-9711.webp" alt="A smiling rider on an e-bike in a cobbled Florentine street" width="720" height="960" loading="lazy">
+          <img class="iwm-img-warm" src="images/day4-perfumer.webp" alt="A smiling Florentine perfumer beside his antique perfume organ lined with tiny bottles" width="720" height="960" loading="lazy">
+          </div>
+          <button type="button" class="slides__btn slides__btn--prev" aria-label="Previous photo"><svg class="iwm-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></button>
+          <button type="button" class="slides__btn slides__btn--next" aria-label="Next photo"><svg class="iwm-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></button>
+          <div class="slides__dots"></div>
+        </div>
+      </figure>
       <div class="it-day__body">
         <p class="eyebrow">Day 4</p>
         <h2 id="day4" class="it-day__title">Cypress, Cobblestones and Marbled Paper</h2>
@@ -119,7 +153,18 @@
     </article>
 
     <article class="it-day" aria-labelledby="day5">
-      <figure class="it-day__print"><img class="iwm-img-warm" src="images/oltrarno-greengrocer-2325.webp" alt="Wooden crates of zucchini flowers, tomatoes, peppers and aubergines at a neighbourhood greengrocer" width="720" height="960" loading="lazy"></figure>
+      <figure class="it-day__print">
+        <div class="slides" data-slides role="region" aria-roledescription="carousel" aria-label="Photos from Day 5">
+          <div class="slides__track" tabindex="0">
+          <img class="iwm-img-warm" src="images/oltrarno-greengrocer-2325.webp" alt="Wooden crates of zucchini flowers, tomatoes, peppers and aubergines at a neighbourhood greengrocer" width="720" height="960" loading="lazy">
+          <img class="iwm-img-warm" src="images/day5-balloon-arno.webp" alt="A hot air balloon drifting over the Arno and the riverside palazzi of Florence" width="720" height="960" loading="lazy">
+          <img class="iwm-img-warm" src="images/day5-pizza.webp" alt="A wood-fired pizza with salami, olives and zucchini beside a glass of white wine" width="720" height="960" loading="lazy">
+          </div>
+          <button type="button" class="slides__btn slides__btn--prev" aria-label="Previous photo"><svg class="iwm-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></button>
+          <button type="button" class="slides__btn slides__btn--next" aria-label="Next photo"><svg class="iwm-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg></button>
+          <div class="slides__dots"></div>
+        </div>
+      </figure>
       <div class="it-day__body">
         <p class="eyebrow">Day 5</p>
         <h2 id="day5" class="it-day__title">Markets and Immersion</h2>

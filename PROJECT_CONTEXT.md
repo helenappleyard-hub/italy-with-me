@@ -106,7 +106,7 @@ Current proposed structure, subject to Helen’s approval:
 - **Price:** €1,500 per person. **Group:** limited to 6 guests plus Helen.
 - **Included:** all tours, activities and guidance (incl. farm cooking class, e-bike tour with Florence Bike Tours, marbled paper workshop), coffee and pastry breakfast, lunches, afternoon aperitivo.
 - **Not included:** accommodation (Helen suggests places to stay), dinners and wine with dinner.
-- Day-by-day copy was written from Helen's notes and approved in chat. Venue names "BIG bakery" and "Bulli e Balena" confirmed by Helen. Photos are placeholders from the existing site images; Helen may supply her own per day.
+- Day-by-day copy was written from Helen's notes and approved in chat. Venue names "BIG bakery" and "Bulli e Balena" confirmed by Helen. Day photos: Helen supplied her own for Days 1, 2, 4 and 5 (15 Dec 2026), shown as swipeable slideshows alongside existing site images.
 - **TODO:** 3 day tour (Christmas Market plus 3 Day Tour, 12 to 14 November 2027) itinerary and price.
 
 ### Artisan content pool

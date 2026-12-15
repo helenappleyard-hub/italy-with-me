@@ -17,7 +17,7 @@
 .it-day { width: 100%; max-width: 1000px; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); align-items: start; }
 .it-day__print { margin: 0; background: var(--surface-card); padding: 12px 12px 14px; box-shadow: var(--shadow-print); transform: rotate(-1deg); width: 100%; max-width: 380px; justify-self: center; box-sizing: border-box; }
 .it-day:nth-child(even) .it-day__print { transform: rotate(1deg); }
-.it-day__print img { display: block; width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; }
+.it-day__print > img { display: block; width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; }
 .it-day__body { display: flex; flex-direction: column; gap: var(--space-4); }
 .it-day__title { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(30px, 4.5vw, 42px); line-height: 1.1; color: var(--text-heading); text-wrap: balance; }
 .it-day__body p { margin: 0; font-size: var(--fs-body); line-height: 1.65; text-wrap: pretty; max-width: var(--measure); }
@@ -50,3 +50,8 @@
 .it-fun span { font-size: var(--fs-small); color: var(--text-body); }
 
 .it-back { display: inline-flex; }
+
+/* Photo slideshows inside the day prints */
+.it-day__print .slides { position: relative; aspect-ratio: 4 / 5; }
+.it-day__print .slides__btn { width: 40px; height: 40px; }
+.it-welcome { font-family: var(--font-display); font-size: clamp(21px, 2.6vw, 24px) !important; line-height: 1.45 !important; color: var(--iwm-olive-800); }
