@@ -111,3 +111,8 @@ a:hover { color: var(--text-link-hover); }
 .xmas__text { margin: 0; line-height: 1.6; text-wrap: pretty; }
 .xmas__note { transform: rotate(-2deg); transform-origin: left center; }
 @media (min-width: 720px) { .xmas { grid-template-columns: 260px minmax(0, 1fr); } }
+
+/* Copy email address button (footer) */
+.copy-email { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px; background: transparent; border: 1px solid var(--border-rule); border-radius: var(--radius-pill); color: var(--iwm-burgundy-700); font-family: var(--font-body); font-size: var(--fs-small); cursor: pointer; }
+.copy-email:hover { background: var(--action-secondary-hover-bg); }
+.copy-email:focus-visible { outline: none; box-shadow: var(--focus-ring); }
