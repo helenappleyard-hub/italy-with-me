@@ -1,0 +1,74 @@
+/* 5 day tour itinerary page. Builds on the design system tokens and page.css. */
+
+.it-top { padding: var(--space-5) var(--gutter) 0; display: flex; justify-content: center; }
+.it-top a { display: block; width: 200px; max-width: 60%; line-height: 0; border-radius: 2px; }
+.it-top a:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+.it-top img { display: block; width: 100%; height: auto; }
+
+.it-hero { padding: var(--space-5) var(--gutter) var(--space-7); display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--space-4); }
+.it-hero__title { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(38px, 6.5vw, 60px); line-height: 1.06; color: var(--text-heading); max-width: 18ch; text-wrap: balance; }
+.it-hero__sub { margin: 0; font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: clamp(20px, 2.8vw, 26px); line-height: 1.3; color: var(--iwm-olive-800); }
+.it-hero__lead { margin: 0; max-width: 60ch; font-size: clamp(17px, 2.2vw, 19px); line-height: 1.6; text-wrap: pretty; }
+
+.it-facts { width: 100%; max-width: 880px; margin-top: var(--space-4); --facts-n: 3; text-align: left; }
+
+/* Days */
+.it-days { padding: 0 var(--gutter) var(--section-y); display: flex; flex-direction: column; align-items: center; gap: clamp(56px, 9vw, 96px); }
+.it-day { width: 100%; max-width: 1000px; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); align-items: start; }
+.it-day__print { margin: 0; background: var(--surface-card); padding: 12px 12px 14px; box-shadow: var(--shadow-print); transform: rotate(-1deg); width: 100%; max-width: 380px; justify-self: center; box-sizing: border-box; }
+.it-day:nth-child(even) .it-day__print { transform: rotate(1deg); }
+.it-day__print > img { display: block; width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; }
+.it-day__body { display: block; }
+.it-day__body::after { content: ""; display: block; clear: both; }
+.it-day__body > * + * { margin-top: var(--space-4) !important; }
+.it-day__title { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(30px, 4.5vw, 42px); line-height: 1.1; color: var(--text-heading); text-wrap: balance; }
+.it-day__body p { margin: 0; font-size: var(--fs-body); line-height: 1.65; text-wrap: pretty; max-width: var(--measure); }
+.it-day__body em { font-style: italic; }
+.it-hoods { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-3); max-width: var(--measure); }
+.it-hoods li { padding-left: var(--space-4); border-left: 2px solid var(--border-gold); line-height: 1.6; }
+.it-hoods strong { font-weight: 600; color: var(--text-heading); }
+.it-note { font-size: var(--fs-small) !important; color: var(--text-secondary); font-style: italic; }
+
+@media (min-width: 800px) {
+  .it-day { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(40px, 6vw, 72px); }
+  .it-day:nth-child(even) .it-day__print { order: 2; }
+  .it-day__print { position: sticky; top: var(--space-6); }
+}
+
+/* Included */
+.it-band { background: var(--surface-band); padding: var(--section-y) var(--gutter); display: flex; justify-content: center; }
+.it-band__inner { width: 100%; max-width: var(--container-narrow); display: flex; flex-direction: column; gap: var(--space-5); }
+.it-price { margin: 0; font-family: var(--font-caps); font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: var(--text-accent); line-height: 1.6; }
+.it-band p { margin: 0; font-size: var(--fs-body); line-height: 1.65; text-wrap: pretty; }
+.it-list { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: var(--space-2); line-height: 1.6; }
+.it-list li::marker { color: var(--iwm-burgundy-700); }
+.it-sub { margin: var(--space-3) 0 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(24px, 3.4vw, 30px); line-height: 1.2; color: var(--text-heading); }
+
+/* Did you know */
+.it-facts-fun { padding: var(--section-y) var(--gutter); display: flex; flex-direction: column; align-items: center; gap: var(--space-6); }
+.it-fun { width: 100%; max-width: 1000px; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: var(--space-5); }
+.it-fun li { background: var(--surface-card); border: 1px solid var(--border-hairline); border-radius: var(--radius-3); box-shadow: var(--shadow-card); padding: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); line-height: 1.6; }
+.it-fun strong { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; line-height: 1.25; color: var(--text-heading); }
+.it-fun span { font-size: var(--fs-small); color: var(--text-body); }
+
+.it-back { display: inline-flex; }
+
+
+.it-welcome { font-family: var(--font-display); font-size: clamp(21px, 2.6vw, 24px) !important; line-height: 1.45 !important; color: var(--iwm-olive-800); }
+.it-hoods { display: flow-root; }
+
+/* Snapshots scattered through the day text */
+.it-snap { clear: both; margin: var(--space-2) 0 var(--space-4); width: min(230px, 46%); box-sizing: border-box; background: var(--surface-card); padding: 9px 9px 4px; box-shadow: var(--shadow-print); display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.it-snap img { display: block; width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; }
+.it-snap figcaption { text-align: center; line-height: 1.2; padding: 2px 4px; }
+.it-snap--r { float: right; margin-left: var(--space-5); transform: rotate(1.6deg); }
+.it-snap--l { float: left; margin-right: var(--space-5); transform: rotate(-1.6deg); }
+.it-day__body > .it-snap { margin-top: var(--space-2) !important; }
+@media (max-width: 520px) {
+  .it-snap { width: 62%; }
+  .it-snap--r, .it-snap--l { float: none; margin: var(--space-5) auto !important; }
+}
+
+/* More moments polaroid strip */
+.it-moments { flex-direction: column; align-items: center; gap: var(--space-7); padding-top: var(--section-y); }
+.it-moments .taste__row { max-width: 1000px; }
