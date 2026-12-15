@@ -18,7 +18,9 @@
 .it-day__print { margin: 0; background: var(--surface-card); padding: 12px 12px 14px; box-shadow: var(--shadow-print); transform: rotate(-1deg); width: 100%; max-width: 380px; justify-self: center; box-sizing: border-box; }
 .it-day:nth-child(even) .it-day__print { transform: rotate(1deg); }
 .it-day__print > img { display: block; width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; }
-.it-day__body { display: flex; flex-direction: column; gap: var(--space-4); }
+.it-day__body { display: block; }
+.it-day__body::after { content: ""; display: block; clear: both; }
+.it-day__body > * + * { margin-top: var(--space-4) !important; }
 .it-day__title { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(30px, 4.5vw, 42px); line-height: 1.1; color: var(--text-heading); text-wrap: balance; }
 .it-day__body p { margin: 0; font-size: var(--fs-body); line-height: 1.65; text-wrap: pretty; max-width: var(--measure); }
 .it-day__body em { font-style: italic; }
@@ -51,7 +53,22 @@
 
 .it-back { display: inline-flex; }
 
-/* Photo slideshows inside the day prints */
-.it-day__print .slides { position: relative; aspect-ratio: 4 / 5; }
-.it-day__print .slides__btn { width: 40px; height: 40px; }
+
 .it-welcome { font-family: var(--font-display); font-size: clamp(21px, 2.6vw, 24px) !important; line-height: 1.45 !important; color: var(--iwm-olive-800); }
+.it-hoods { display: flow-root; }
+
+/* Snapshots scattered through the day text */
+.it-snap { clear: both; margin: var(--space-2) 0 var(--space-4); width: min(230px, 46%); box-sizing: border-box; background: var(--surface-card); padding: 9px 9px 4px; box-shadow: var(--shadow-print); display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.it-snap img { display: block; width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; }
+.it-snap figcaption { text-align: center; line-height: 1.2; padding: 2px 4px; }
+.it-snap--r { float: right; margin-left: var(--space-5); transform: rotate(1.6deg); }
+.it-snap--l { float: left; margin-right: var(--space-5); transform: rotate(-1.6deg); }
+.it-day__body > .it-snap { margin-top: var(--space-2) !important; }
+@media (max-width: 520px) {
+  .it-snap { width: 62%; }
+  .it-snap--r, .it-snap--l { float: none; margin: var(--space-5) auto !important; }
+}
+
+/* More moments polaroid strip */
+.it-moments { flex-direction: column; align-items: center; gap: var(--space-7); padding-top: var(--section-y); }
+.it-moments .taste__row { max-width: 1000px; }
