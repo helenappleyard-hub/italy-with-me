@@ -72,3 +72,6 @@
 /* More moments polaroid strip */
 .it-moments { flex-direction: column; align-items: center; gap: var(--space-7); padding-top: var(--section-y); }
 .it-moments .taste__row { max-width: 1000px; }
+
+/* Photos: natural colour with a gentle lift (no sepia on this page) */
+.it-day__print img, .it-snap img, .it-moments .polaroid img { filter: saturate(1.15) contrast(1.05) brightness(1.02); }
