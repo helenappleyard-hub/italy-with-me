@@ -91,5 +91,6 @@ but can take up to 48 hours.
 ## Credits
 
 - Fleur-de-lys ornament: [Lorc](https://lorcblog.blogspot.com/), from [game-icons.net](https://game-icons.net/), licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- Antique print shop photo (home page, Marbled Paper card): Ali AOUF on [Unsplash](https://unsplash.com/photos/qpt2t9lWTaI), Unsplash License.
 - Icons: [Lucide](https://lucide.dev/) (ISC licence).
 - Fonts: Cormorant Garamond, Cinzel, Source Serif 4 and Caveat (SIL Open Font License), self-hosted in `site/ds/fonts/`.
