@@ -137,3 +137,22 @@ html { scroll-behavior: smooth; }
 /* Dates and contact form, now at the bottom of the home page */
 .join { padding: var(--section-y) var(--gutter); display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--space-4); }
 .join__lead { margin: 0 0 var(--space-3); max-width: 52ch; font-size: var(--fs-body); line-height: 1.6; text-wrap: pretty; }
+
+/* 5 day tour feature (replaces the four walk cards) */
+.tour5 { width: 100%; max-width: 1000px; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr); background: var(--surface-card); border: 1px solid var(--border-hairline); border-radius: var(--radius-3); box-shadow: var(--shadow-card); overflow: hidden; }
+.tour5__media { position: relative; aspect-ratio: 4 / 3; background: var(--surface-band); }
+.tour5__body { padding: clamp(22px, 4vw, 40px); display: flex; flex-direction: column; gap: var(--space-3); }
+.tour5__dates { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(24px, 3vw, 30px); line-height: 1.15; color: var(--text-heading); }
+.tour5__price { margin: 0; line-height: 1.5; }
+.tour5__price strong { color: var(--iwm-burgundy-700); font-weight: 600; }
+.tour5__list { margin: var(--space-2) 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: var(--space-3); }
+.tour5__list li { padding-left: var(--space-4); border-left: 2px solid var(--border-gold); line-height: 1.55; text-wrap: pretty; }
+.tour5__list strong { color: var(--iwm-burgundy-700); font-weight: 600; }
+.tour5__note { margin: 0; transform: rotate(-2deg); transform-origin: left center; }
+.tour5__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-2); }
+@media (min-width: 860px) {
+  .tour5 { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }
+  .tour5__media { aspect-ratio: auto; min-height: 100%; }
+  .tour5__media .slides__track { position: absolute; inset: 0; }
+}
+.xmas-wrap { background: var(--surface-band); display: flex; justify-content: center; padding: 0 var(--gutter) var(--section-y); }
