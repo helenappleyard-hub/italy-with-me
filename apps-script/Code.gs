@@ -13,7 +13,13 @@ var HEADERS = ['Date', 'First name', 'Email', 'When', 'Who', 'Which walk', 'ID']
 var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 var LABELS = {
-  when: { soon: 'Within 6 months', year: 'In 6–12 months', later: 'Later' },
+  when: {
+    'sep-2027': '5 day tour: 25 to 29 September 2027',
+    'oct-2027': '5 day tour: 17 to 21 October 2027',
+    '1day-2027': '1 day Florence Immersion tour (20 Sep to 14 Nov 2027)',
+    'nov-2027': 'Christmas in Florence 3 day tour (November 2027)',
+    soon: 'Within 6 months', year: 'In 6–12 months', later: 'Later'
+  },
   who: { solo: 'Just me', partner: 'My partner', friends: 'A friend or two', group: 'A small group' },
   walk: { artisans: 'The Hidden Artisans of Santo Spirito', wine: 'Florence Wine Window Tour', workshops: 'Workshops', experiences: 'Experiences' }
 };
