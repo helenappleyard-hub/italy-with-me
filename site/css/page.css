@@ -116,3 +116,10 @@ a:hover { color: var(--text-link-hover); }
 .copy-email { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px; background: transparent; border: 1px solid var(--border-rule); border-radius: var(--radius-pill); color: var(--iwm-burgundy-700); font-family: var(--font-body); font-size: var(--fs-small); cursor: pointer; }
 .copy-email:hover { background: var(--action-secondary-hover-bg); }
 .copy-email:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+
+/* One day tours card */
+.oneday { margin-bottom: var(--space-6); }
+.oneday .xmas__print { transform: rotate(1.5deg); }
+.oneday__facts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; line-height: 1.5; }
+.oneday__facts li { padding-left: var(--space-4); border-left: 2px solid var(--border-gold); }
+.oneday__facts strong { color: var(--iwm-burgundy-700); font-weight: 600; }
