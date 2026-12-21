@@ -307,3 +307,6 @@ A proposed enquiry form could collect name, email, preferred experience, approxi
 - [ ] Confirm any applicable privacy and booking terms with the appropriate owner.
 - [x] Check responsive layouts, accessibility, performance, and search metadata (live site verified at 1366px and 390px, 25 Sep 2026).
 - [ ] Remove unresolved public placeholders and obtain Helen’s approval before publishing.
+
+### Sign-up tour choice workaround (21 Dec 2026)
+The live Apps Script still has the old LABELS, so "When" answers save blank. Until Helen pastes the updated `apps-script/Code.gs` and deploys a new version, `site/js/signup.js` also sends a second sign-up whose name is "First · tour" so the tour shows in the sheet and her email. Remove that block once the script is updated, or each tour choice will appear twice.

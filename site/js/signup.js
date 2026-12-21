@@ -120,6 +120,18 @@
     };
     // The sign-up itself is already saved; don't hold the guest up on the extras.
     if (SIGNUP_ENDPOINT && (answers.when || answers.who)) post(answers).catch(function () {});
+    // The live Apps Script only records the old "When" answers, so a tour choice is
+    // also sent as a second sign-up with the tour added to the name. That name is
+    // saved in the sheet and shown in Helen's notification email.
+    if (SIGNUP_ENDPOINT && answers.when) {
+      var whenSelect = document.getElementById('when');
+      var tour = whenSelect.options[whenSelect.selectedIndex].text;
+      var first = nameInput.value.trim() || 'Someone';
+      post({ action: 'signup', name: (first + ' · ' + tour).slice(0, 80), email: email, website: '' })
+        .then(function (data) {
+          if (data.id && answers.who) post({ action: 'details', id: data.id, email: email, who: answers.who }).catch(function () {});
+        }).catch(function () {});
+    }
     show('done');
   });
 
