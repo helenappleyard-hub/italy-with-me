@@ -156,3 +156,4 @@ html { scroll-behavior: smooth; }
   .tour5__media .slides__track { position: absolute; inset: 0; }
 }
 .xmas-wrap { background: var(--surface-band); display: flex; justify-content: center; padding: 0 var(--gutter) var(--section-y); }
+.walks .oneday { margin-bottom: 0; }
