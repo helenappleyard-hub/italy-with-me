@@ -133,3 +133,7 @@ a:hover { color: var(--text-link-hover); }
 .oneday-wrap { display: flex; justify-content: center; padding: var(--space-7) var(--gutter) 0; }
 .oneday-wrap .oneday { margin-bottom: 0; }
 html { scroll-behavior: smooth; }
+
+/* Dates and contact form, now at the bottom of the home page */
+.join { padding: var(--section-y) var(--gutter); display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--space-4); }
+.join__lead { margin: 0 0 var(--space-3); max-width: 52ch; font-size: var(--fs-body); line-height: 1.6; text-wrap: pretty; }
