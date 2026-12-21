@@ -310,3 +310,6 @@ A proposed enquiry form could collect name, email, preferred experience, approxi
 
 ### Sign-up tour choice workaround (21 Dec 2026)
 The live Apps Script still has the old LABELS, so "When" answers save blank. Until Helen pastes the updated `apps-script/Code.gs` and deploys a new version, `site/js/signup.js` also sends a second sign-up whose name is "First · tour" so the tour shows in the sheet and her email. Remove that block once the script is updated, or each tour choice will appear twice.
+
+### 1 day tour (confirmed by Helen, 21 Dec 2026)
+- Page: `site/one-day-tour.html`. EUR 300 per person, up to 6 guests, any day 20 Sep to 14 Nov 2027. Included: guided day, coffee and pastry, traditional lunch, wine window glass and aperitivo. Linked from the home page ribbon and one day card.
