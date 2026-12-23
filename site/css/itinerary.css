@@ -116,3 +116,28 @@
 .it-makers__pair .it-snap:first-child { transform: rotate(-1.6deg); }
 .it-makers__pair .it-snap:last-child { transform: rotate(1.6deg); }
 @media (min-width: 700px) { .it-makers__wall .it-snap:last-child:nth-child(3n+1) { grid-column: 2; } }
+
+/* Scrapbook collage (1 day): scattered polaroids, no gaps.
+   Phones: two across, staggered (an odd count opens with one larger polaroid).
+   Wider screens: rows of three, middle ones dropped lower. */
+.it-collage { width: 100%; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; row-gap: 18px; padding-bottom: 24px; }
+.it-collage .it-snap { width: calc(50% - 4px); margin: 0 -2px !important; float: none; position: relative; }
+.it-collage .it-snap img, .it-collage .it-snap video { aspect-ratio: 4 / 5; object-fit: cover; height: auto; }
+.it-collage .it-snap:nth-child(odd) { transform: rotate(-2deg); }
+.it-collage .it-snap:nth-child(even) { transform: rotate(1.8deg) translateY(22px); }
+.it-collage .it-snap:nth-child(4n+3) { transform: rotate(1.2deg); }
+.it-collage .it-snap:nth-child(4n) { transform: rotate(-1.4deg) translateY(22px); }
+.it-collage .it-snap:first-child:nth-last-child(odd) { width: 76%; margin-bottom: 6px !important; transform: rotate(-1.2deg); }
+.it-collage .it-snap:first-child:nth-last-child(odd) ~ .it-snap:nth-child(even) { transform: rotate(-2deg); }
+.it-collage .it-snap:first-child:nth-last-child(odd) ~ .it-snap:nth-child(odd) { transform: rotate(1.8deg) translateY(22px); }
+.it-collage .it-snap:hover, .it-collage .it-snap:focus-within { z-index: 2; }
+@media (max-width: 520px) { .it-collage .it-snap { padding: 6px 6px 3px; } }
+@media (min-width: 700px) {
+  .it-collage { row-gap: 26px; padding-bottom: 40px; }
+  .it-collage .it-snap, .it-collage .it-snap:first-child:nth-last-child(odd) { width: calc(33.333% - 6px); margin: 0 -4px !important; }
+  .it-collage .it-snap:nth-child(n):nth-child(n) { transform: rotate(-2.2deg) translateY(4px); }
+  .it-collage .it-snap:nth-child(n):nth-child(3n+2) { transform: rotate(1.6deg) translateY(40px); z-index: 1; }
+  .it-collage .it-snap:nth-child(n):nth-child(3n) { transform: rotate(-1deg) translateY(10px); }
+  .it-collage .it-snap:nth-child(n):nth-child(6n+4) { transform: rotate(1.8deg) translateY(12px); }
+  .it-collage .it-snap:nth-child(n):nth-child(6n+6) { transform: rotate(2.4deg) translateY(2px); }
+}
