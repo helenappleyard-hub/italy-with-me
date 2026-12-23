@@ -166,3 +166,6 @@ html { scroll-behavior: smooth; }
 .review__quote p { margin: 0; }
 .review__author { margin-top: var(--space-2); font-size: 34px; color: #2F4A2E; }
 .review__author::before { content: "– "; }
+.review__by { display: flex; flex-direction: column; align-items: center; gap: 2px; margin-top: var(--space-2); }
+.review__by .review__author { margin-top: 0; }
+.review__date { font-family: var(--font-caps); font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--text-secondary); }
