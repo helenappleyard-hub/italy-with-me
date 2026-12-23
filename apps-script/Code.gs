@@ -53,7 +53,7 @@ function saveSignup_(data) {
     to: NOTIFY_EMAIL,
     subject: 'New Italy With Me sign-up: ' + (name || email),
     body: 'Someone joined the list.\n\nName: ' + (name || '(not given)') + '\nEmail: ' + email +
-      '\n\nAll sign-ups are in your "Italy With Me sign-ups" Google Sheet.'
+      '\n\nAll sign-ups are in your "Italy With Me – Bookings" Google Sheet.'
   });
   return { ok: true, id: id };
 }
@@ -65,9 +65,19 @@ function saveDetails_(data) {
   var ids = sheet.getRange(2, 7, Math.max(sheet.getLastRow() - 1, 1), 1).getValues();
   for (var i = ids.length - 1; i >= 0; i--) {
     if (ids[i][0] === id) {
-      sheet.getRange(i + 2, 4, 1, 3).setValues([[
-        label_('when', data.when), label_('who', data.who), label_('walk', data.walk)
-      ]]);
+      var when = label_('when', data.when), who = label_('who', data.who);
+      sheet.getRange(i + 2, 4, 1, 3).setValues([[when, who, label_('walk', data.walk)]]);
+      if (when || who) {
+        var row = sheet.getRange(i + 2, 2, 1, 2).getValues()[0];
+        MailApp.sendEmail({
+          to: NOTIFY_EMAIL,
+          subject: 'Tour interest: ' + (row[0] || row[1]) + (when ? ' · ' + when : ''),
+          body: 'A sign-up told you a little more.\n\nName: ' + (row[0] || '(not given)') +
+            '\nEmail: ' + row[1] + '\nTour: ' + (when || 'Not sure yet') +
+            '\nComing with: ' + (who || 'Not sure yet') +
+            '\n\nAll sign-ups are in your "Italy With Me – Bookings" Google Sheet.'
+        });
+      }
       return { ok: true };
     }
   }
