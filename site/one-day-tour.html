@@ -58,7 +58,10 @@
 
   <section class="it-days" aria-label="The day, from morning to evening">
     <article class="it-day" aria-labelledby="part1">
-      <figure class="it-day__print"><img src="images/day1-duomo-from-piazzale.webp" alt="Looking down over Florence from Piazzale Michelangelo, the Duomo and bell tower rising above the rooftops with mist on the hills beyond" width="720" height="960" loading="lazy"></figure>
+      <div class="it-day__side">
+        <figure class="it-day__print"><img src="images/day1-duomo-from-piazzale.webp" alt="Looking down over Florence from Piazzale Michelangelo, the Duomo and bell tower rising above the rooftops with mist on the hills beyond" width="720" height="960" loading="lazy"></figure>
+        <figure class="it-snap it-video it-video--side"><video src="video/big-bakery-morning.mp4" poster="video/big-bakery-morning.jpg" width="540" height="960" autoplay muted loop playsinline preload="metadata" aria-label="Walking into a Florentine bakery in the morning: trays of pastries, the café inside and a cream-filled cornetto dusted with sugar"></video><button type="button" class="it-video__sound" aria-pressed="false">Sound on</button><figcaption class="iwm-script iwm-script--sm">Morning pastries</figcaption></figure>
+      </div>
       <div class="it-day__body">
         <p class="eyebrow">Morning · from 9am</p>
         <h2 id="part1" class="it-day__title">Coffee, Views and Hidden Gardens</h2>
@@ -93,7 +96,7 @@
           <figure class="it-snap"><img src="images/lunch-antipasti.webp" alt="A plate of Tuscan antipasti with salami, crostini, a savoury tart and a little pot topped with black truffle, beside a glass of white wine" width="720" height="960" loading="lazy"><figcaption class="iwm-script iwm-script--sm">Antipasti to start</figcaption></figure>
           <figure class="it-snap"><img src="images/lunch-truffle-pici.webp" alt="Handmade pici pasta in a creamy sauce, covered in shaved truffle, in a turquoise bowl" width="720" height="960" loading="lazy"><figcaption class="iwm-script iwm-script--sm">Truffle season</figcaption></figure>
           <figure class="it-snap"><img src="images/lunch-tuscan-beans.webp" alt="A bowl of creamy white Tuscan beans with grated bottarga and black pepper, a glass of white wine behind" width="720" height="960" loading="lazy"><figcaption class="iwm-script iwm-script--sm">Tuscan beans</figcaption></figure>
-          <figure class="it-snap"><img src="images/polaroid-lunch-7545.webp" alt="Helen smiling over two big bowls of pasta at a sunny trattoria table" width="360" height="360" loading="lazy"><figcaption class="iwm-script iwm-script--sm">Pasta for lunch</figcaption></figure>
+          <figure class="it-snap"><img src="images/lunch-bistecca.webp" alt="A sliced bistecca alla fiorentina, pink and salted, on a wooden board with a carving knife" width="720" height="900" loading="lazy"><figcaption class="iwm-script iwm-script--sm">Bistecca!</figcaption></figure>
         </div>
       </div>
     </article>
@@ -158,5 +161,6 @@
     </div>
   </footer>
 </main>
+<script src="js/video-sound.js" defer></script>
 </body>
 </html>
