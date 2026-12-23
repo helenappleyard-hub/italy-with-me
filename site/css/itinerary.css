@@ -75,3 +75,10 @@
 
 /* Photos: natural colour with a gentle lift (no sepia on this page) */
 .it-day__print img, .it-snap img, .it-moments .polaroid img { filter: saturate(1.15) contrast(1.05) brightness(1.02); }
+
+/* Lunch photo grid (1 day) */
+.it-feast { clear: both; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); margin-top: var(--space-5); max-width: 520px; }
+.it-feast .it-snap { width: 100%; margin: 0 !important; float: none; }
+.it-feast .it-snap:nth-child(odd) { transform: rotate(-1.6deg); }
+.it-feast .it-snap:nth-child(even) { transform: rotate(1.6deg); }
+@media (max-width: 520px) { .it-feast { gap: var(--space-4) var(--space-3); } .it-feast .it-snap { padding: 6px 6px 3px; } }
