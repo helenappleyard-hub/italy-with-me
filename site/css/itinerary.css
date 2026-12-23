@@ -141,3 +141,11 @@
   .it-collage .it-snap:nth-child(n):nth-child(6n+4) { transform: rotate(1.8deg) translateY(12px); }
   .it-collage .it-snap:nth-child(n):nth-child(6n+6) { transform: rotate(2.4deg) translateY(2px); }
 }
+
+/* Day-by-day run-down (5 day): what happens when, in order */
+.it-flow { list-style: none; margin: 0 auto; padding: 0; width: 100%; max-width: 640px; display: flex; flex-direction: column; gap: var(--space-4); counter-reset: none; }
+.it-flow li { position: relative; padding: 0 0 0 var(--space-5); border-left: 2px solid var(--border-gold); }
+.it-flow li::before { content: ""; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--surface-page, #f6efe1); border: 2px solid var(--border-gold); }
+.it-flow__when { margin: 0 0 4px !important; font-family: var(--font-display); font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--text-accent, #8a1c2b); }
+.it-flow p { margin: 0; font-size: var(--fs-body); line-height: 1.65; text-wrap: pretty; }
+.it-makers__intro .it-welcome { font-family: var(--font-display); font-style: normal; font-size: clamp(19px, 2.4vw, 22px); line-height: 1.45; color: var(--iwm-olive-800); }
